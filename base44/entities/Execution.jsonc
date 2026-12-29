@@ -1,0 +1,307 @@
+{
+  "name": "Execution",
+  "type": "object",
+  "properties": {
+    "template_id": {
+      "type": "string"
+    },
+    "template_name": {
+      "type": "string"
+    },
+    "template_version": {
+      "type": "number"
+    },
+    "requires_approval": {
+      "type": "boolean",
+      "default": true
+    },
+    "requires_start_location": {
+      "type": "boolean",
+      "default": true
+    },
+    "location_id": {
+      "type": "string"
+    },
+    "location_name": {
+      "type": "string"
+    },
+    "location_address": {
+      "type": "string"
+    },
+    "executor_id": {
+      "type": "string"
+    },
+    "executor_name": {
+      "type": "string"
+    },
+    "executor_email": {
+      "type": "string"
+    },
+    "approver_id": {
+      "type": "string"
+    },
+    "approver_name": {
+      "type": "string"
+    },
+    "scheduled_date": {
+      "type": "string",
+      "format": "date"
+    },
+    "start_time": {
+      "type": "string",
+      "description": "Hora inicial (HH:MM)"
+    },
+    "end_time": {
+      "type": "string",
+      "description": "Hora final (HH:MM)"
+    },
+    "due_at": {
+      "type": "string"
+    },
+    "recurrence_id": {
+      "type": "string",
+      "description": "ID que agrupa execu\u00e7\u00f5es recorrentes"
+    },
+    "routine_id": {
+      "type": "string",
+      "description": "Rotina recorrente que gerou esta execu\u00e7\u00e3o"
+    },
+    "recurrence_config": {
+      "type": "object",
+      "description": "Configura\u00e7\u00e3o da recorr\u00eancia",
+      "properties": {
+        "period": {
+          "type": "string",
+          "enum": [
+            "semanal",
+            "quinzenal",
+            "mensal",
+            "custom"
+          ]
+        },
+        "custom_days": {
+          "type": "number"
+        },
+        "occurrences": {
+          "type": "number"
+        },
+        "end_date": {
+          "type": "string",
+          "format": "date"
+        },
+        "weekdays": {
+          "type": "array",
+          "items": {
+            "type": "number"
+          },
+          "description": "Dias da semana selecionados (0=Dom, 1=Seg, ..., 6=Sab)"
+        }
+      }
+    },
+    "priority": {
+      "type": "string",
+      "enum": [
+        "baixa",
+        "media",
+        "alta"
+      ],
+      "default": "media"
+    },
+    "instructions": {
+      "type": "string"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "disponivel",
+        "em_execucao",
+        "aguardando_aprovacao",
+        "aprovado",
+        "reprovado",
+        "correcao_solicitada",
+        "cancelado"
+      ],
+      "default": "disponivel"
+    },
+    "started_at": {
+      "type": "string"
+    },
+    "finished_at": {
+      "type": "string"
+    },
+    "submitted_at": {
+      "type": "string"
+    },
+    "approved_at": {
+      "type": "string"
+    },
+    "overtime_minutes": {
+      "type": "number",
+      "description": "Minutos excedidos al\u00e9m do hor\u00e1rio final previsto"
+    },
+    "notified_1h": {
+      "type": "boolean",
+      "default": false
+    },
+    "notified_30m": {
+      "type": "boolean",
+      "default": false
+    },
+    "start_latitude": {
+      "type": "number"
+    },
+    "start_longitude": {
+      "type": "number"
+    },
+    "start_accuracy": {
+      "type": "number"
+    },
+    "out_of_radius": {
+      "type": "boolean",
+      "default": false
+    },
+    "approval_comment": {
+      "type": "string"
+    },
+    "organization_id": {
+      "type": "string",
+      "description": "Empresa vinculada"
+    },
+    "organization_name": {
+      "type": "string"
+    },
+    "items": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "description_snapshot": {
+            "type": "string"
+          },
+          "instructions_snapshot": {
+            "type": "string"
+          },
+          "response_type_snapshot": {
+            "type": "string"
+          },
+          "order_number": {
+            "type": "number"
+          },
+          "required": {
+            "type": "boolean"
+          },
+          "photo_required": {
+            "type": "boolean"
+          },
+          "observation_required": {
+            "type": "boolean"
+          },
+          "location_required": {
+            "type": "boolean"
+          },
+          "allows_not_applicable": {
+            "type": "boolean"
+          },
+          "minimum_value": {
+            "type": "number"
+          },
+          "maximum_value": {
+            "type": "number"
+          },
+          "response_value": {
+            "type": "string"
+          },
+          "status": {
+            "type": "string",
+            "enum": [
+              "pendente",
+              "concluido",
+              "nao_conforme",
+              "nao_aplicavel"
+            ],
+            "default": "pendente"
+          },
+          "observation": {
+            "type": "string"
+          },
+          "approver_observation": {
+            "type": "string",
+            "description": "Observa\u00e7\u00e3o do aprovador por item"
+          },
+          "photos": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "completed_at": {
+            "type": "string"
+          },
+          "latitude": {
+            "type": "number"
+          },
+          "longitude": {
+            "type": "number"
+          },
+          "needs_correction": {
+            "type": "boolean",
+            "default": false
+          }
+        }
+      }
+    }
+  },
+  "required": [
+    "template_id"
+  ],
+  "rls": {
+    "read": {
+      "$or": [
+        {
+          "data.organization_id": "{{user.data.organization_id}}"
+        },
+        {
+          "user_condition": {
+            "role": "admin"
+          }
+        }
+      ]
+    },
+    "create": {
+      "$or": [
+        {
+          "data.organization_id": "{{user.data.organization_id}}"
+        },
+        {
+          "user_condition": {
+            "role": "admin"
+          }
+        }
+      ]
+    },
+    "update": {
+      "$or": [
+        {
+          "data.organization_id": "{{user.data.organization_id}}"
+        },
+        {
+          "user_condition": {
+            "role": "admin"
+          }
+        }
+      ]
+    },
+    "delete": {
+      "$or": [
+        {
+          "data.organization_id": "{{user.data.organization_id}}"
+        },
+        {
+          "user_condition": {
+            "role": "admin"
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/7list-app-icon.svg" />
+    <link rel="apple-touch-icon" href="/7list-app-icon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+    <link rel="manifest" href="/manifest.json" />
+    <meta name="theme-color" content="#0e2741" />
+    <title>7list</title>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script>
+      (function () {
+        var publicAuthPaths = ['/login', '/register', '/forgot-password', '/reset-password'];
+        if (!publicAuthPaths.includes(window.location.pathname)) return;
+        var url = new URL(window.location.href);
+        if (!url.searchParams.has('access_token')) {
+          window.localStorage.removeItem('base44_access_token');
+          window.localStorage.removeItem('token');
+        }
+        if (url.searchParams.has('analytics-enable')) return;
+        url.searchParams.set('analytics-enable', 'false');
+        window.history.replaceState({}, '', url.pathname + '?' + url.searchParams.toString() + url.hash);
+      })();
+    </script>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

@@ -1,0 +1,44 @@
+{
+  "name": "Execution Reminders",
+  "description": "Envia lembretes por e-mail aos funcion\u00e1rios 1 hora e 30 minutos antes do in\u00edcio de cada execu\u00e7\u00e3o, para organiza\u00e7\u00f5es cujo plano tem notifica\u00e7\u00f5es habilitadas.",
+  "trigger": {
+    "condition": null,
+    "config": {
+      "trigger_type": "scheduled",
+      "events": [],
+      "schedule_mode": "recurring",
+      "cron_expression": "*/5 * * * *",
+      "one_time_date": null,
+      "timezone": "America/Sao_Paulo",
+      "interval_value": null,
+      "interval_unit": null,
+      "interval_anchor": null,
+      "ends_type": "never",
+      "ends_on_date": null,
+      "ends_after_count": null
+    }
+  },
+  "definition": {
+    "document": {
+      "dsl": "1.0.0",
+      "name": "execution_reminders",
+      "version": "1.0",
+      "namespace": "base44"
+    },
+    "do": [
+      {
+        "send_reminders": {
+          "call": "invoke_backend_function",
+          "with": {
+            "function_name": "send-execution-reminders"
+          },
+          "then": "end",
+          "x-base44": {
+            "title": "Enviar lembretes",
+            "description": "Verifica execu\u00e7\u00f5es pr\u00f3ximas e envia notifica\u00e7\u00f5es"
+          }
+        }
+      }
+    ]
+  }
+}

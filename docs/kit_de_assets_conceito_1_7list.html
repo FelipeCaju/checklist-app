@@ -1,0 +1,467 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kit de Assets Conceito 1 - 7list</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Outfit:wght@500;700;900&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      background-color: #0b0f19;
+      color: #f8fafc;
+    }
+    .font-outfit {
+      font-family: 'Outfit', sans-serif;
+    }
+    .glass-card {
+      background: rgba(18, 24, 38, 0.75);
+      backdrop-filter: blur(16px);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+    }
+    .grid-bg {
+      background-image: radial-gradient(rgba(244, 63, 94, 0.15) 1px, transparent 1px);
+      background-size: 28px 28px;
+    }
+    .checkerboard {
+      background-color: #0f172a;
+      background-image: linear-gradient(45deg, #1e293b 25%, transparent 25%), linear-gradient(-45deg, #1e293b 25%, transparent 25%), linear-gradient(45deg, transparent 75%, #1e293b 75%), linear-gradient(-45deg, transparent 75%, #1e293b 75%);
+      background-size: 20px 20px;
+      background-position: 0 0, 0 10px, 10px -10px, -10px 0px;
+    }
+  </style>
+</head>
+<body class="min-h-screen grid-bg pb-20">
+
+  <header class="border-b border-slate-800 bg-slate-950/80 backdrop-filter blur-md sticky top-0 z-50">
+    <div class="max-w-7xl mx-auto px-6 py-4 flex flex-col sm:flex-row justify-between items-center gap-4">
+      <div class="flex items-center gap-3">
+        <div class="w-10 h-10 bg-gradient-to-br from-rose-500 to-pink-600 rounded-xl flex items-center justify-center p-2 shadow-lg shadow-rose-500/20">
+          <svg viewBox="0 0 100 100" class="w-full h-full fill-white">
+            <path d="M 22 32 C 22 26, 26 22, 32 22 L 78 22 C 83 22, 86 27, 83 31 L 52 78 C 49 82, 43 82, 40 78 L 24 58 C 21 54, 25 48, 30 51 L 42 61 L 70 28 L 32 28 C 28 28, 26 30, 26 32 Z" />
+          </svg>
+        </div>
+        <div>
+          <h1 class="text-xl font-bold text-white tracking-tight flex items-center gap-2">
+            7list <span class="text-xs bg-rose-500/10 text-rose-400 border border-rose-500/20 px-2 py-0.5 rounded-md font-normal">Conceito 1 Oficial</span>
+          </h1>
+          <p class="text-xs text-slate-400">Gerador e Central de Downloads de Assets do Projeto</p>
+        </div>
+      </div>
+      
+      <div class="flex gap-2">
+        <a href="#app-icon" class="px-3 py-1.5 text-xs font-semibold rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-200 transition">Ícone App</a>
+        <a href="#menu-logo" class="px-3 py-1.5 text-xs font-semibold rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-200 transition">Logo Menu</a>
+        <a href="#login-bg" class="px-3 py-1.5 text-xs font-semibold rounded-lg bg-rose-600 hover:bg-rose-500 text-white transition shadow-lg shadow-rose-600/30">Fundo Tela de Login</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="max-w-7xl mx-auto px-6 mt-8 space-y-12">
+
+    <!-- SECTION 1: ÍCONE DO APP / FAVICON -->
+    <section id="app-icon" class="glass-card rounded-2xl p-6 md:p-8 space-y-6">
+      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 border-b border-slate-800 pb-4">
+        <div>
+          <span class="text-xs font-bold text-rose-400 uppercase tracking-widest">Asset #1</span>
+          <h2 class="text-2xl font-bold text-white mt-0.5">Ícone do Aplicativo / Favicon</h2>
+          <p class="text-sm text-slate-400">Utilizado para atalho no celular, PWA, favicon do navegador e avatares.</p>
+        </div>
+        <div class="flex items-center gap-2">
+          <button onclick="downloadAppIconPNG(512)" class="px-4 py-2 text-xs font-bold rounded-xl bg-rose-600 hover:bg-rose-500 text-white flex items-center gap-2 transition shadow-lg shadow-rose-600/30">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"></path></svg>
+            Baixar Ícone PNG (512x512)
+          </button>
+        </div>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-8 items-center">
+        <!-- Display Large -->
+        <div class="flex flex-col items-center justify-center p-8 bg-slate-950/80 rounded-2xl border border-slate-800/80 space-y-4">
+          <div class="w-36 h-36 bg-gradient-to-br from-rose-500 via-rose-600 to-pink-600 rounded-[32px] p-6 shadow-2xl shadow-rose-500/30 flex items-center justify-center transition transform hover:scale-105 duration-300">
+            <svg viewBox="0 0 100 100" class="w-full h-full fill-white drop-shadow-md">
+              <path d="M 22 32 C 22 26, 26 22, 32 22 L 78 22 C 83 22, 86 27, 83 31 L 52 78 C 49 82, 43 82, 40 78 L 24 58 C 21 54, 25 48, 30 51 L 42 61 L 70 28 L 32 28 C 28 28, 26 30, 26 32 Z" />
+            </svg>
+          </div>
+          <span class="text-xs font-medium text-slate-400">App Icon HD (512x512)</span>
+        </div>
+
+        <!-- Medium Sizes -->
+        <div class="flex flex-col items-center justify-center p-8 bg-slate-950/80 rounded-2xl border border-slate-800/80 space-y-4">
+          <div class="flex items-end gap-6">
+            <div class="flex flex-col items-center gap-2">
+              <div class="w-16 h-16 bg-gradient-to-br from-rose-500 to-pink-600 rounded-2xl p-2.5 shadow-lg shadow-rose-500/20 flex items-center justify-center">
+                <svg viewBox="0 0 100 100" class="w-full h-full fill-white">
+                  <path d="M 22 32 C 22 26, 26 22, 32 22 L 78 22 C 83 22, 86 27, 83 31 L 52 78 C 49 82, 43 82, 40 78 L 24 58 C 21 54, 25 48, 30 51 L 42 61 L 70 28 L 32 28 C 28 28, 26 30, 26 32 Z" />
+                </svg>
+              </div>
+              <span class="text-[10px] text-slate-500">64x64</span>
+            </div>
+
+            <div class="flex flex-col items-center gap-2">
+              <div class="w-10 h-10 bg-gradient-to-br from-rose-500 to-pink-600 rounded-xl p-1.5 flex items-center justify-center">
+                <svg viewBox="0 0 100 100" class="w-full h-full fill-white">
+                  <path d="M 22 32 C 22 26, 26 22, 32 22 L 78 22 C 83 22, 86 27, 83 31 L 52 78 C 49 82, 43 82, 40 78 L 24 58 C 21 54, 25 48, 30 51 L 42 61 L 70 28 L 32 28 C 28 28, 26 30, 26 32 Z" />
+                </svg>
+              </div>
+              <span class="text-[10px] text-slate-500">40x40</span>
+            </div>
+
+            <div class="flex flex-col items-center gap-2">
+              <div class="w-7 h-7 bg-gradient-to-br from-rose-500 to-pink-600 rounded-lg p-1 flex items-center justify-center">
+                <svg viewBox="0 0 100 100" class="w-full h-full fill-white">
+                  <path d="M 22 32 C 22 26, 26 22, 32 22 L 78 22 C 83 22, 86 27, 83 31 L 52 78 C 49 82, 43 82, 40 78 L 24 58 C 21 54, 25 48, 30 51 L 42 61 L 70 28 L 32 28 C 28 28, 26 30, 26 32 Z" />
+                </svg>
+              </div>
+              <span class="text-[10px] text-slate-500">Favicon 28x28</span>
+            </div>
+          </div>
+          <span class="text-xs font-medium text-slate-400">Diferentes Tamanhos de Tela</span>
+        </div>
+
+        <!-- SVG Source Code -->
+        <div class="bg-slate-950 p-4 rounded-xl border border-slate-800 space-y-2">
+          <div class="flex justify-between items-center">
+            <span class="text-xs font-bold text-slate-300">SVG Vetorial do Ícone</span>
+            <button onclick="copyToClipboard('svg-code-1')" class="text-xs text-rose-400 hover:underline">Copiar SVG</button>
+          </div>
+          <textarea id="svg-code-1" readonly class="w-full h-28 bg-slate-900 border border-slate-800 text-[11px] font-mono text-slate-300 p-2.5 rounded-lg focus:outline-none resize-none">&lt;svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100%" height="100%" fill="currentColor"&gt;
+  &lt;path d="M 22 32 C 22 26, 26 22, 32 22 L 78 22 C 83 22, 86 27, 83 31 L 52 78 C 49 82, 43 82, 40 78 L 24 58 C 21 54, 25 48, 30 51 L 42 61 L 70 28 L 32 28 C 28 28, 26 30, 26 32 Z" /&gt;
+&lt;/svg&gt;</textarea>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 2: LOGO PARA O MENU / NAVBAR -->
+    <section id="menu-logo" class="glass-card rounded-2xl p-6 md:p-8 space-y-6">
+      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 border-b border-slate-800 pb-4">
+        <div>
+          <span class="text-xs font-bold text-rose-400 uppercase tracking-widest">Asset #2</span>
+          <h2 class="text-2xl font-bold text-white mt-0.5">Logo Completa para o Menu / Navbar</h2>
+          <p class="text-sm text-slate-400">Versão horizontal combinando o ícone "7+" e o texto "7list" para o cabeçalho do sistema.</p>
+        </div>
+        <div class="flex flex-wrap gap-2">
+          <button onclick="downloadMenuLogoPNG('dark')" class="px-3.5 py-2 text-xs font-bold rounded-xl bg-slate-800 hover:bg-slate-700 text-white flex items-center gap-2 border border-slate-700 transition">
+            <svg class="w-4 h-4 text-rose-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"></path></svg>
+            Logo p/ Modo Escuro (PNG)
+          </button>
+          <button onclick="downloadMenuLogoPNG('light')" class="px-3.5 py-2 text-xs font-bold rounded-xl bg-slate-100 hover:bg-white text-slate-900 flex items-center gap-2 transition">
+            <svg class="w-4 h-4 text-rose-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"></path></svg>
+            Logo p/ Modo Claro (PNG)
+          </button>
+        </div>
+      </div>
+
+      <div class="grid md:grid-cols-2 gap-8">
+        <!-- Dark Mode Navbar Preview -->
+        <div class="space-y-2">
+          <span class="text-xs font-semibold text-slate-400">Aplicação no Menu - Modo Escuro (Dark Theme)</span>
+          <div class="bg-slate-950 p-6 rounded-2xl border border-slate-800 flex items-center justify-between">
+            <div class="flex items-center gap-3">
+              <div class="w-11 h-11 bg-gradient-to-br from-rose-500 to-pink-600 rounded-xl p-2 flex items-center justify-center shadow-lg shadow-rose-500/20">
+                <svg viewBox="0 0 100 100" class="w-full h-full fill-white">
+                  <path d="M 22 32 C 22 26, 26 22, 32 22 L 78 22 C 83 22, 86 27, 83 31 L 52 78 C 49 82, 43 82, 40 78 L 24 58 C 21 54, 25 48, 30 51 L 42 61 L 70 28 L 32 28 C 28 28, 26 30, 26 32 Z" />
+                </svg>
+              </div>
+              <div class="font-outfit text-3xl font-extrabold tracking-tight text-white">
+                7<span class="text-rose-500">list</span>
+              </div>
+            </div>
+            
+            <div class="hidden sm:flex items-center gap-4 text-xs font-semibold text-slate-400">
+              <span class="text-white">Checklists</span>
+              <span>Relatórios</span>
+              <span>Configurações</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Light Mode Navbar Preview -->
+        <div class="space-y-2">
+          <span class="text-xs font-semibold text-slate-400">Aplicação no Menu - Modo Claro (Light Theme)</span>
+          <div class="bg-slate-100 p-6 rounded-2xl border border-slate-300 flex items-center justify-between">
+            <div class="flex items-center gap-3">
+              <div class="w-11 h-11 bg-gradient-to-br from-rose-500 to-pink-600 rounded-xl p-2 flex items-center justify-center shadow-md">
+                <svg viewBox="0 0 100 100" class="w-full h-full fill-white">
+                  <path d="M 22 32 C 22 26, 26 22, 32 22 L 78 22 C 83 22, 86 27, 83 31 L 52 78 C 49 82, 43 82, 40 78 L 24 58 C 21 54, 25 48, 30 51 L 42 61 L 70 28 L 32 28 C 28 28, 26 30, 26 32 Z" />
+                </svg>
+              </div>
+              <div class="font-outfit text-3xl font-extrabold tracking-tight text-slate-900">
+                7<span class="text-rose-600">list</span>
+              </div>
+            </div>
+            
+            <div class="hidden sm:flex items-center gap-4 text-xs font-semibold text-slate-600">
+              <span class="text-slate-900">Checklists</span>
+              <span>Relatórios</span>
+              <span>Configurações</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- HTML Code for Menu -->
+      <div class="bg-slate-950 p-4 rounded-xl border border-slate-800 space-y-2">
+        <div class="flex justify-between items-center">
+          <span class="text-xs font-bold text-slate-300">Código HTML/Tailwind para colocar no Menu do seu Sistema</span>
+          <button onclick="copyToClipboard('html-menu-code')" class="text-xs text-rose-400 hover:underline">Copiar Código</button>
+        </div>
+        <textarea id="html-menu-code" readonly class="w-full h-24 bg-slate-900 border border-slate-800 text-[11px] font-mono text-slate-300 p-2.5 rounded-lg focus:outline-none resize-none">&lt;div class="flex items-center gap-3"&gt;
+  &lt;div class="w-10 h-10 bg-gradient-to-br from-rose-500 to-pink-600 rounded-xl p-2 flex items-center justify-center text-white shadow-md shadow-rose-500/20"&gt;
+    &lt;svg viewBox="0 0 100 100" class="w-full h-full fill-current"&gt;
+      &lt;path d="M 22 32 C 22 26, 26 22, 32 22 L 78 22 C 83 22, 86 27, 83 31 L 52 78 C 49 82, 43 82, 40 78 L 24 58 C 21 54, 25 48, 30 51 L 42 61 L 70 28 L 32 28 C 28 28, 26 30, 26 32 Z" /&gt;
+    &lt;/svg&gt;
+  &lt;/div&gt;
+  &lt;span class="font-['Outfit'] text-2xl font-black tracking-tight text-white"&gt;
+    7&lt;span class="text-rose-500"&gt;list&lt;/span&gt;
+  &lt;/span&gt;
+&lt;/div&gt;</textarea>
+      </div>
+    </section>
+
+    <!-- SECTION 3: FUNDO PARA TELA DE LOGIN -->
+    <section id="login-bg" class="glass-card rounded-2xl p-6 md:p-8 space-y-6 border-l-4 border-l-rose-500">
+      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 border-b border-slate-800 pb-4">
+        <div>
+          <span class="text-xs font-bold text-rose-400 uppercase tracking-widest">Asset #3</span>
+          <h2 class="text-2xl font-bold text-white mt-0.5">Imagem de Fundo para Tela de Login</h2>
+          <p class="text-sm text-slate-400">Background tecnológico e elegante com a marca d'água do Conceito 1 (Renderizado em alta resolução 1920x1080).</p>
+        </div>
+        <div class="flex items-center gap-2">
+          <button onclick="downloadLoginBgPNG()" class="px-5 py-2.5 text-xs font-bold rounded-xl bg-rose-600 hover:bg-rose-500 text-white flex items-center gap-2 transition shadow-xl shadow-rose-600/30">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"></path></svg>
+            Baixar Fundo Login HD (1920x1080 PNG)
+          </button>
+        </div>
+      </div>
+
+      <!-- Preview Canvas / Live Display -->
+      <div class="space-y-3">
+        <div class="relative rounded-2xl overflow-hidden border border-slate-700/80 shadow-2xl">
+          <!-- Canvas preview box simulating login screen -->
+          <div class="relative aspect-video w-full bg-slate-950 flex items-center justify-center overflow-hidden">
+            <!-- Background Artwork generated dynamically -->
+            <canvas id="loginBgCanvas" width="1920" height="1080" class="absolute inset-0 w-full h-full object-cover"></canvas>
+
+            <!-- Mock Login Card Overlay over the generated background -->
+            <div class="relative z-10 w-full max-w-sm p-6 rounded-2xl bg-slate-900/90 backdrop-blur-md border border-slate-700/60 shadow-2xl space-y-4 text-center">
+              <div class="flex justify-center">
+                <div class="w-12 h-12 bg-gradient-to-br from-rose-500 to-pink-600 rounded-xl p-2.5 flex items-center justify-center text-white shadow-lg shadow-rose-500/30">
+                  <svg viewBox="0 0 100 100" class="w-full h-full fill-current">
+                    <path d="M 22 32 C 22 26, 26 22, 32 22 L 78 22 C 83 22, 86 27, 83 31 L 52 78 C 49 82, 43 82, 40 78 L 24 58 C 21 54, 25 48, 30 51 L 42 61 L 70 28 L 32 28 C 28 28, 26 30, 26 32 Z" />
+                  </svg>
+                </div>
+              </div>
+              <div>
+                <h3 class="font-outfit text-2xl font-black text-white">7<span class="text-rose-500">list</span></h3>
+                <p class="text-xs text-slate-400 mt-1">Acesse sua conta para gerenciar checklists</p>
+              </div>
+              <div class="space-y-2 text-left">
+                <div class="h-9 bg-slate-800/80 rounded-lg border border-slate-700 px-3 flex items-center text-xs text-slate-500">usuario@7list.com</div>
+                <div class="h-9 bg-slate-800/80 rounded-lg border border-slate-700 px-3 flex items-center text-xs text-slate-500">••••••••••••</div>
+              </div>
+              <button class="w-full py-2 bg-rose-600 hover:bg-rose-500 text-white font-bold text-xs rounded-lg transition shadow-md shadow-rose-600/30">Entrar no Sistema</button>
+            </div>
+          </div>
+        </div>
+        <p class="text-xs text-slate-400 text-center">Pré-visualização da tela de login com a imagem gerada no fundo e a caixa de login centralizada.</p>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Hidden Canvas for Exporting App Icons and Logos -->
+  <canvas id="exportCanvas" class="hidden"></canvas>
+
+  <script>
+    // Copy code snippet helper
+    function copyToClipboard(id) {
+      const textarea = document.getElementById(id);
+      textarea.select();
+      document.execCommand('copy');
+      alert('Código copiado para a área de transferência!');
+    }
+
+    // Render Login Background Canvas in High Definition (1920x1080)
+    function drawLoginBackground() {
+      const canvas = document.getElementById('loginBgCanvas');
+      const ctx = canvas.getContext('2d');
+      const width = canvas.width;
+      const height = canvas.height;
+
+      // 1. Dark Gradient Background
+      const bgGrad = ctx.createRadialGradient(width * 0.7, height * 0.3, 100, width / 2, height / 2, width);
+      bgGrad.addColorStop(0, '#1e1022');
+      bgGrad.addColorStop(0.5, '#0f172a');
+      bgGrad.addColorStop(1, '#070a12');
+      ctx.fillStyle = bgGrad;
+      ctx.fillRect(0, 0, width, height);
+
+      // 2. Subtle Grid
+      ctx.strokeStyle = 'rgba(255, 255, 255, 0.03)';
+      ctx.lineWidth = 1;
+      const gridSize = 40;
+      for (let x = 0; x < width; x += gridSize) {
+        ctx.beginPath();
+        ctx.moveTo(x, 0);
+        ctx.lineTo(x, height);
+        ctx.stroke();
+      }
+      for (let y = 0; y < height; y += gridSize) {
+        ctx.beginPath();
+        ctx.moveTo(0, y);
+        ctx.lineTo(width, y);
+        ctx.stroke();
+      }
+
+      // 3. Vibrant Glow Orbs
+      const glow1 = ctx.createRadialGradient(width * 0.8, height * 0.25, 0, width * 0.8, height * 0.25, 500);
+      glow1.addColorStop(0, 'rgba(244, 63, 94, 0.25)');
+      glow1.addColorStop(1, 'rgba(244, 63, 94, 0)');
+      ctx.fillStyle = glow1;
+      ctx.fillRect(0, 0, width, height);
+
+      const glow2 = ctx.createRadialGradient(width * 0.2, height * 0.8, 0, width * 0.2, height * 0.8, 400);
+      glow2.addColorStop(0, 'rgba(225, 29, 72, 0.15)');
+      glow2.addColorStop(1, 'rgba(225, 29, 72, 0)');
+      ctx.fillStyle = glow2;
+      ctx.fillRect(0, 0, width, height);
+
+      // 4. Large Faded Watermark of Concept 1 Symbol in the background
+      ctx.save();
+      ctx.translate(width * 0.75, height * 0.5);
+      ctx.scale(6.5, 6.5);
+      ctx.translate(-50, -50);
+
+      const symbolPath = new Path2D("M 22 32 C 22 26, 26 22, 32 22 L 78 22 C 83 22, 86 27, 83 31 L 52 78 C 49 82, 43 82, 40 78 L 24 58 C 21 54, 25 48, 30 51 L 42 61 L 70 28 L 32 28 C 28 28, 26 30, 26 32 Z");
+      
+      const pathGrad = ctx.createLinearGradient(0, 0, 100, 100);
+      pathGrad.addColorStop(0, 'rgba(244, 63, 94, 0.12)');
+      pathGrad.addColorStop(1, 'rgba(236, 72, 153, 0.02)');
+      
+      ctx.fillStyle = pathGrad;
+      ctx.fill(symbolPath);
+      ctx.restore();
+    }
+
+    // Download App Icon PNG (512x512)
+    function downloadAppIconPNG(size) {
+      const canvas = document.createElement('canvas');
+      canvas.width = size;
+      canvas.height = size;
+      const ctx = canvas.getContext('2d');
+
+      // Rounded rect background with gradient
+      const radius = size * 0.22;
+      const grad = ctx.createLinearGradient(0, 0, size, size);
+      grad.addColorStop(0, '#f43f5e');
+      grad.addColorStop(0.5, '#e11d48');
+      grad.addColorStop(1, '#db2777');
+
+      ctx.beginPath();
+      ctx.moveTo(radius, 0);
+      ctx.lineTo(size - radius, 0);
+      ctx.quadraticCurveTo(size, 0, size, radius);
+      ctx.lineTo(size, size - radius);
+      ctx.quadraticCurveTo(size, size, size - radius, size);
+      ctx.lineTo(radius, size);
+      ctx.quadraticCurveTo(0, size, 0, size - radius);
+      ctx.lineTo(0, radius);
+      ctx.quadraticCurveTo(0, 0, radius, 0);
+      ctx.closePath();
+      ctx.fillStyle = grad;
+      ctx.fill();
+
+      // Draw white symbol
+      ctx.save();
+      const scale = size / 100;
+      ctx.scale(scale, scale);
+      const symbolPath = new Path2D("M 22 32 C 22 26, 26 22, 32 22 L 78 22 C 83 22, 86 27, 83 31 L 52 78 C 49 82, 43 82, 40 78 L 24 58 C 21 54, 25 48, 30 51 L 42 61 L 70 28 L 32 28 C 28 28, 26 30, 26 32 Z");
+      ctx.fillStyle = '#ffffff';
+      ctx.fill(symbolPath);
+      ctx.restore();
+
+      // Download
+      const link = document.createElement('a');
+      link.download = `7list-app-icon-${size}x${size}.png`;
+      link.href = canvas.toDataURL('image/png');
+      link.click();
+    }
+
+    // Download Menu Logo PNG
+    function downloadMenuLogoPNG(theme) {
+      const canvas = document.createElement('canvas');
+      canvas.width = 600;
+      canvas.height = 160;
+      const ctx = canvas.getContext('2d');
+
+      // Icon Container
+      const size = 120;
+      const radius = 28;
+      ctx.save();
+      ctx.translate(20, 20);
+
+      const grad = ctx.createLinearGradient(0, 0, size, size);
+      grad.addColorStop(0, '#f43f5e');
+      grad.addColorStop(1, '#e11d48');
+
+      ctx.beginPath();
+      ctx.moveTo(radius, 0);
+      ctx.lineTo(size - radius, 0);
+      ctx.quadraticCurveTo(size, 0, size, radius);
+      ctx.lineTo(size, size - radius);
+      ctx.quadraticCurveTo(size, size, size - radius, size);
+      ctx.lineTo(radius, size);
+      ctx.quadraticCurveTo(0, size, 0, size - radius);
+      ctx.lineTo(0, radius);
+      ctx.quadraticCurveTo(0, 0, radius, 0);
+      ctx.closePath();
+      ctx.fillStyle = grad;
+      ctx.fill();
+
+      // Icon Path
+      ctx.scale(1.2, 1.2);
+      const symbolPath = new Path2D("M 22 32 C 22 26, 26 22, 32 22 L 78 22 C 83 22, 86 27, 83 31 L 52 78 C 49 82, 43 82, 40 78 L 24 58 C 21 54, 25 48, 30 51 L 42 61 L 70 28 L 32 28 C 28 28, 26 30, 26 32 Z");
+      ctx.fillStyle = '#ffffff';
+      ctx.fill(symbolPath);
+      ctx.restore();
+
+      // Text "7list"
+      ctx.font = '900 90px "Outfit", sans-serif';
+      ctx.textBaseline = 'middle';
+
+      // Text "7"
+      ctx.fillStyle = theme === 'dark' ? '#ffffff' : '#0f172a';
+      ctx.fillText('7', 165, 80);
+
+      // Text "list"
+      const text7Width = ctx.measureText('7').width;
+      ctx.fillStyle = theme === 'dark' ? '#f43f5e' : '#e11d48';
+      ctx.fillText('list', 165 + text7Width, 80);
+
+      // Download
+      const link = document.createElement('a');
+      link.download = `7list-logo-menu-${theme}.png`;
+      link.href = canvas.toDataURL('image/png');
+      link.click();
+    }
+
+    // Download Login Background PNG
+    function downloadLoginBgPNG() {
+      const canvas = document.getElementById('loginBgCanvas');
+      const link = document.createElement('a');
+      link.download = '7list-fundo-tela-login-1920x1080.png';
+      link.href = canvas.toDataURL('image/png');
+      link.click();
+    }
+
+    // Initialize canvas on load
+    window.onload = function() {
+      drawLoginBackground();
+    };
+  </script>
+</body>
+</html>

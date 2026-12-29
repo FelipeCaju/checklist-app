@@ -1,0 +1,165 @@
+{
+  "name": "ChecklistTemplate",
+  "type": "object",
+  "properties": {
+    "name": {
+      "type": "string"
+    },
+    "description": {
+      "type": "string"
+    },
+    "category": {
+      "type": "string"
+    },
+    "instructions": {
+      "type": "string"
+    },
+    "version": {
+      "type": "number",
+      "default": 1
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "rascunho",
+        "publicado",
+        "arquivado"
+      ],
+      "default": "rascunho"
+    },
+    "requires_approval": {
+      "type": "boolean",
+      "default": true
+    },
+    "requires_start_location": {
+      "type": "boolean",
+      "default": true
+    },
+    "requires_end_location": {
+      "type": "boolean",
+      "default": false
+    },
+    "estimated_minutes": {
+      "type": "number"
+    },
+    "organization_id": {
+      "type": "string",
+      "description": "Empresa vinculada"
+    },
+    "organization_name": {
+      "type": "string"
+    },
+    "items": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "description": {
+            "type": "string"
+          },
+          "instructions": {
+            "type": "string"
+          },
+          "order_number": {
+            "type": "number"
+          },
+          "response_type": {
+            "type": "string",
+            "enum": [
+              "concluido",
+              "sim_nao",
+              "conforme",
+              "texto",
+              "numero",
+              "foto"
+            ],
+            "default": "concluido"
+          },
+          "required": {
+            "type": "boolean",
+            "default": true
+          },
+          "photo_required": {
+            "type": "boolean",
+            "default": false
+          },
+          "observation_required": {
+            "type": "boolean",
+            "default": false
+          },
+          "location_required": {
+            "type": "boolean",
+            "default": false
+          },
+          "allows_not_applicable": {
+            "type": "boolean",
+            "default": false
+          },
+          "minimum_value": {
+            "type": "number"
+          },
+          "maximum_value": {
+            "type": "number"
+          },
+          "active": {
+            "type": "boolean",
+            "default": true
+          }
+        }
+      }
+    }
+  },
+  "required": [
+    "name"
+  ],
+  "rls": {
+    "create": {
+      "$or": [
+        {
+          "data.organization_id": "{{user.data.organization_id}}"
+        },
+        {
+          "user_condition": {
+            "role": "admin"
+          }
+        }
+      ]
+    },
+    "read": {
+      "$or": [
+        {
+          "data.organization_id": "{{user.data.organization_id}}"
+        },
+        {
+          "user_condition": {
+            "role": "admin"
+          }
+        }
+      ]
+    },
+    "update": {
+      "$or": [
+        {
+          "data.organization_id": "{{user.data.organization_id}}"
+        },
+        {
+          "user_condition": {
+            "role": "admin"
+          }
+        }
+      ]
+    },
+    "delete": {
+      "$or": [
+        {
+          "data.organization_id": "{{user.data.organization_id}}"
+        },
+        {
+          "user_condition": {
+            "role": "admin"
+          }
+        }
+      ]
+    }
+  }
+}

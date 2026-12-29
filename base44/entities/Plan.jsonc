@@ -1,0 +1,139 @@
+{
+  "name": "Plan",
+  "type": "object",
+  "properties": {
+    "name": {
+      "type": "string"
+    },
+    "description": {
+      "type": "string"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "ativo",
+        "inativo"
+      ],
+      "default": "ativo"
+    },
+    "color": {
+      "type": "string",
+      "description": "Cor para destaque visual (hex)"
+    },
+    "order": {
+      "type": "number",
+      "default": 0
+    },
+    "monthly_price": {
+      "type": "number",
+      "description": "Valor mensal em centavos"
+    },
+    "annual_price": {
+      "type": "number",
+      "description": "Valor anual em centavos"
+    },
+    "trial_days": {
+      "type": "number",
+      "default": 0,
+      "description": "Dias de per\u00edodo de teste"
+    },
+    "features": {
+      "type": "object",
+      "description": "Limites e recursos do plano",
+      "properties": {
+        "max_users": {
+          "type": "number",
+          "description": "-1 = ilimitado"
+        },
+        "max_templates": {
+          "type": "number",
+          "description": "-1 = ilimitado"
+        },
+        "max_executions_per_month": {
+          "type": "number",
+          "description": "-1 = ilimitado"
+        },
+        "max_locations": {
+          "type": "number",
+          "description": "-1 = ilimitado"
+        },
+        "max_storage_mb": {
+          "type": "number",
+          "description": "-1 = ilimitado"
+        },
+        "max_photos_per_checklist": {
+          "type": "number"
+        },
+        "max_approvers": {
+          "type": "number",
+          "description": "-1 = ilimitado"
+        },
+        "max_admins": {
+          "type": "number",
+          "description": "-1 = ilimitado"
+        },
+        "gps_radius_meters": {
+          "type": "number",
+          "description": "-1 = sem limite"
+        },
+        "allows_geofencing": {
+          "type": "boolean"
+        },
+        "allows_location_validation": {
+          "type": "boolean"
+        },
+        "requires_start_in_radius": {
+          "type": "boolean"
+        },
+        "can_upload_video": {
+          "type": "boolean"
+        },
+        "can_export_pdf": {
+          "type": "boolean"
+        },
+        "can_export_excel": {
+          "type": "boolean"
+        },
+        "can_use_action_plan": {
+          "type": "boolean"
+        },
+        "can_use_qrcode": {
+          "type": "boolean"
+        },
+        "can_use_recurrence": {
+          "type": "boolean",
+          "description": "Permite agendar execu\u00e7\u00f5es recorrentes"
+        },
+        "allows_notifications": {
+          "type": "boolean",
+          "description": "Habilita notifica\u00e7\u00f5es de lembrete para funcion\u00e1rios"
+        },
+        "can_use_tracking": {
+          "type": "boolean",
+          "description": "Permite rastreamento de funcion\u00e1rios no mapa"
+        }
+      }
+    }
+  },
+  "required": [
+    "name"
+  ],
+  "rls": {
+    "read": {},
+    "create": {
+      "user_condition": {
+        "role": "admin"
+      }
+    },
+    "update": {
+      "user_condition": {
+        "role": "admin"
+      }
+    },
+    "delete": {
+      "user_condition": {
+        "role": "admin"
+      }
+    }
+  }
+}
